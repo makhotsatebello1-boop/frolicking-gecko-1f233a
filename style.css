@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+    margin: 0%;
+    padding: 0%;
+    font-size: 16px;
+}
+nav ul{
+    background-color: antiquewhite;
+    list-style: none;
+    padding: 0%;
+    display: flex;
+}
+.lian {
+    text-align: left;
+    padding: 40px;
+    background-color: antiquewhite;
+
+}
